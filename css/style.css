@@ -213,9 +213,58 @@ main {
     color: #5a5a5a;
 }
 
-/* Vertical offset for the CV page content */
-.cv-box {
-    margin-top: 100px;
+/* Small note under a paper description, e.g. a registry link (research page) */
+.about-box p.paper-note {
+    margin-left: 30px;
+    margin-top: -12px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #5a5a5a;
+}
+
+.about-box p.paper-note a {
+    color: #1a5490;
+}
+
+/* Section label: small grey caps over a thin divider (replaces underlined headings) */
+.about-box .section-label {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #6a6a6a;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 6px;
+    margin-bottom: 20px;
+}
+
+.about-box .section-label:not(:first-child) {
+    margin-top: 40px;
+}
+
+/* Compact teaching list with years aligned right */
+.teaching-list {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.teaching-list li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 20px;
+    padding: 7px 0;
+    border-bottom: 1px dotted #e0e0e0;
+    font-size: 16px;
+    color: #3a3a3a;
+}
+
+.teaching-list .years {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 14px;
+    color: #6a6a6a;
+    white-space: nowrap;
 }
 
 /* Responsive design for smaller screens */
@@ -228,10 +277,6 @@ main {
     .left-column {
         width: 100%;
         align-items: center;
-    }
-
-    .cv-box {
-        margin-top: 0;
     }
 
     nav ul {
